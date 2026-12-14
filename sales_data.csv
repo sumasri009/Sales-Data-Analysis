@@ -1,0 +1,12 @@
+
+Order_ID,Date,Product,Price,Quantity,City
+101,2026-01-05,Laptop,45000,2,Chennai
+102,2026-01-08,Mobile,15000,3,Hyderabad
+103,2026-01-12,Headphones,2000,5,Bangalore
+104,2026-02-03,Laptop,45000,1,Chennai
+105,2026-02-10,Keyboard,1000,4,Hyderabad
+106,2026-02-15,Mobile,15000,2,Bangalore
+107,2026-03-02,Mouse,500,6,Chennai
+108,2026-03-10,Laptop,45000,2,Hyderabad
+109,2026-03-15,Headphones,2000,3,Chennai
+110,2026-03-20,Mobile,15000,4,Bangalore
